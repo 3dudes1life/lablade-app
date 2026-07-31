@@ -1,0 +1,47 @@
+{
+  "appName": "Los Angeles Blade",
+  "tagline": "America's LGBTQ News Source",
+  "siteUrl": "https://www.losangelesblade.com",
+  "wordpressApi": "https://www.losangelesblade.com/wp-json/wp/v2",
+  "rssUrl": "https://www.losangelesblade.com/feed/",
+  "printEditionUrl": "https://issuu.com/losangelesblade/docs/260731",
+  "newsletterUrl": "https://www.losangelesblade.com/subscribe/",
+  "memberUrl": "https://washingtonblade.ac-page.com/support-los-angeles",
+  "advertiseUrl": "https://www.losangelesblade.com/advertise/",
+  "contactUrl": "https://www.losangelesblade.com/contact/",
+  "findCopyUrl": "https://www.losangelesblade.com/find-a-copy/",
+  "eventsUrl": "https://www.losangelesblade.com/category/arts-culture-calendar/events/",
+  "instagramUrl": "https://www.instagram.com/losangelesblade/",
+  "facebookUrl": "https://www.facebook.com/losangelesblade/",
+  "showDemoAds": true,
+  "adDisclosure": "Sponsored",
+  "adPlacements": [
+    {
+      "id": "founding-mobile-partner",
+      "placement": "home-inline",
+      "eyebrow": "LA BLADE MOBILE PARTNER",
+      "headline": "Your brand belongs in the story.",
+      "body": "Premium mobile sponsorship inventory is ready from day one.",
+      "cta": "Advertise in the app",
+      "url": "https://www.losangelesblade.com/advertise/"
+    },
+    {
+      "id": "section-sponsor",
+      "placement": "category-inline",
+      "eyebrow": "SECTION SPONSORSHIP",
+      "headline": "Own a category readers return to.",
+      "body": "Category, event and culture sponsorships can be changed without an app update.",
+      "cta": "See opportunities",
+      "url": "https://www.losangelesblade.com/advertise/"
+    },
+    {
+      "id": "article-sponsor",
+      "placement": "article-inline",
+      "eyebrow": "SUPPORT LGBTQ JOURNALISM",
+      "headline": "Independent journalism needs community support.",
+      "body": "Become a Blade member and help keep LGBTQ news accessible.",
+      "cta": "Support the Blade",
+      "url": "https://washingtonblade.ac-page.com/support-los-angeles"
+    }
+  ]
+}

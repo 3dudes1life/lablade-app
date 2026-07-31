@@ -1,0 +1,14 @@
+{
+  "appId": "com.outatinc.lablade",
+  "appName": "Los Angeles Blade",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "automatic"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
